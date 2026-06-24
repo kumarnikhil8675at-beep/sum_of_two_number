@@ -1,3 +1,3 @@
-a =2
-b=3
-print(a+b)
+first_number=2
+Second_number=3
+print("Total sum of two numbers: ",first_number+Second_number)
